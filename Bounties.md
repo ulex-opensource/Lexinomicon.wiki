@@ -3,7 +3,7 @@
 | Bounty | Status | Discussion|
 | ------ | ------ | ------- |
 | [[Bounty-23]] | Triage | [Getting Ulex/Lexinomicon announced in a publication](https://github.com/ulex-opensource/Lexinomicon/issues/23) |
-| [[Bounty-23]] | Triage | [Improve Ulex footnote links](https://github.com/ulex-opensource/Lexinomicon/issues/24) |
+| [[Bounty-24]] | Triage | [Improve Ulex footnote links](https://github.com/ulex-opensource/Lexinomicon/issues/24) |
 
 ## Stages
 
