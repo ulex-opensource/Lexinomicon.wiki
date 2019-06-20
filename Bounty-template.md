@@ -19,7 +19,7 @@
 
 ## Bounty (Treasurer)
 
-* Address: {}
+* Address: 
 * Currency Network: 
 * Status: 
 
