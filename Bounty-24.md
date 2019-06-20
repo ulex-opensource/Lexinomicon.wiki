@@ -5,9 +5,9 @@
 | key | value |
 | --- | ----- |
 | issue/discussion | [#24](https://github.com/ulex-opensource/Lexinomicon/issues/24) |
-| [Director](https:///ulex-opensource.github.io/Lexinomicon/Roles/Director)     | TBD |
+| [Director](https:///ulex-opensource.github.io/Lexinomicon/Roles/Director)     | Managing Director of the Institute for Competitive Governance |
 | [Executive](https:///ulex-opensource.github.io/Lexinomicon/Roles/Executive)   | TBD |
-| [Treasurer](https:///ulex-opensource.github.io/Lexinomicon/Roles/Treasurer)   | TBD |
+| [Treasurer](https:///ulex-opensource.github.io/Lexinomicon/Roles/Treasurer)   | Ulex Advisory Board |
 
 ## Requirements (Director)
 
