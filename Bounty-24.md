@@ -15,9 +15,11 @@ Make the footnote links bi-directional. Currently the link in the text (e.g. [fo
 
 ## Estimate (Executive)
 
-| size | hours (P50/P90) | bounty (BTC) |
+| size | hours (P50/P90) | bounty (USD) |
 | ---- | --------------- | ------------ |
-|      |                 |              |
+|  XS  | 1/2             | $10          |
+
+This bounty was designed around the minimal value (USD10) for testing the system. 
 
 ## Bounty (Treasurer)
 
