@@ -25,7 +25,7 @@ This bounty was designed around the minimal value (USD10) for testing the system
 
 * Address: https://bounty.cryptotech.guru/apps/2QZxMF5JC6tQQPKR1FrqRj4ZXpKw/crowdfund
 * Currency Network: BTC
-* Status: Open
+* Status: Fully Funded
 
 ## Deliverables (Executive)
 
