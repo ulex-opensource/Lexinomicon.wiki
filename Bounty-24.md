@@ -5,7 +5,7 @@
 | key | value |
 | --- | ----- |
 | issue/discussion | [#24](https://github.com/ulex-opensource/Lexinomicon/issues/24) |
-| [Director](https:///ulex-opensource.github.io/Lexinomicon/Roles/Director)     | Managing Director of the Institute for Competitive Governance |
+| [Director](https:///ulex-opensource.github.io/Lexinomicon/Roles/Director)     | joestartupsocieties |
 | [Executive](https:///ulex-opensource.github.io/Lexinomicon/Roles/Executive)   | TBD |
 | [Treasurer](https:///ulex-opensource.github.io/Lexinomicon/Roles/Treasurer)   | Ulex Advisory Board |
 
