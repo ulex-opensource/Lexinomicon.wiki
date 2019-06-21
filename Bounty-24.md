@@ -7,7 +7,7 @@
 | issue/discussion | [#24](https://github.com/ulex-opensource/Lexinomicon/issues/24) |
 | [Director](https:///ulex-opensource.github.io/Lexinomicon/Roles/Director)     | @joestartupsocieties |
 | [Executive](https:///ulex-opensource.github.io/Lexinomicon/Roles/Executive)   | @macterra|
-| [Treasurer](https:///ulex-opensource.github.io/Lexinomicon/Roles/Treasurer)   | @macterra as acting agent for the Board. |
+| [Treasurer](https:///ulex-opensource.github.io/Lexinomicon/Roles/Treasurer)   | @flaxscrip as acting agent for the Board. |
 
 ## Requirements (Director)
 
@@ -22,7 +22,7 @@ Make the footnote links bi-directional. Currently the link in the text (e.g. [fo
 ## Bounty (Treasurer)
 
 * Address: 
-* Currency Network: 
+* Currency Network:
 * Status: 
 
 ## Deliverables (Executive)
