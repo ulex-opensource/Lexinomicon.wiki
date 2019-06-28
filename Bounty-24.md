@@ -32,3 +32,4 @@ This bounty was designed around the minimal value (USD10) for testing the system
 [PR#1](https://github.com/ulex-opensource/Ulex/pull/1) adds back references to footnotes.
 
 ### Payment request
+https://bounty.cryptotech.guru/payment-requests/a0503990-9e09-4186-9364-2f9a7e0e774a
